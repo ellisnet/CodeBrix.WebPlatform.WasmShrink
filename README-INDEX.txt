@@ -15,6 +15,13 @@ AGENT-README FILES (consumer documentation, one per NuGet package)
       .NET library that finds, prepares and runs the copy for the current
       machine.
 
+BLUEPRINTS (how-to recipes drawn from the sample applications)
+--------------------------------------------------------------
+  BLUEPRINTS-Index.md
+      A pointer: this repository has no sample application, so the
+      recipes for this add-in are in the CodeBrix.WebPlatform
+      repository's blueprint files, which this file names.
+
 MAINTAINER AND EXTRAS
 ---------------------
   MAINTAINER-README.txt

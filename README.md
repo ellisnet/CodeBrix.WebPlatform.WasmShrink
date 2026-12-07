@@ -91,6 +91,9 @@ The NuGet package includes `AGENT-README.txt`, a complete API reference and usag
 Additional sample code and usage examples are available in the `CodeBrix.WebPlatform.WasmShrink.Tests` project:
 https://github.com/ellisnet/CodeBrix.WebPlatform.WasmShrink/tree/main/tests/CodeBrix.WebPlatform.WasmShrink.Tests
 
+Blueprints - how-to recipes drawn from the sample applications that use this add-in - live in the CodeBrix.WebPlatform repository; `BLUEPRINTS-Index.md` in this repository points to them:
+https://github.com/ellisnet/CodeBrix.WebPlatform.WasmShrink/blob/main/BLUEPRINTS-Index.md
+
 ## License
 
 CodeBrix.WebPlatform.WasmShrink is licensed under the Apache License 2.0 - see the
